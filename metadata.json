@@ -1,0 +1,6 @@
+{
+  "name": "Satvik Mishra Portfolio",
+  "description": "Interactive digital portfolio and quantum dashboard for Satvik Mishra, AI Engineer & Quantitative Strategist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
