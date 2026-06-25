@@ -20,3 +20,15 @@ export default defineConfig(() => {
     },
   };
 });
+export default defineConfig(() => {
+  return {
+    base: "/auroraeye-dev/Portfolio_Satvik_Mishra/", // 
+    plugins: [react(), tailwindcss()],
+    resolve: {
+      alias: {
+        '@': path.resolve(__dirname, '.'),
+      },
+    },
+    // ... rest of the configuration
+  };
+});
